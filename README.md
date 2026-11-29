@@ -20,10 +20,10 @@
 powershell
 docker build -t notoriousdt/app:1.0 .
 2. Створення каталогу логів на хості та запуск контейнера з прокиданням порту, змінною середовища й монтуванням логів:
-mkdir -Force .\logs
+mkdir -Force .\logs ;
 docker run -d --name web-demo -p 8080:8080 -e APP_NAME=student-demo -v "${PWD}\logs:/app/logs" notoriousdt/app:1.0
 3. Перевірка відповіді сервера та файлу логів:
-curl.exe -i http://localhost:8080
+curl.exe -i http://localhost:8080 ;
 Get-Content .\logs\access.log
 
 ## Результати перевірки
